@@ -1,0 +1,2 @@
+ID    Name            Location        Phone           Email           Membership Start Date     Plan                 Price      Attendance Loyalty Points Active Status   Full Payment Discount Amount Net Amount Paid
+1     laha            bkt             9807654321      laha@gmail.com  2025-Jan-01               Premium              50000      0          0.0        Active          50000      0.00            10000.00       

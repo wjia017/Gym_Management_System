@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=PremiumMember
+comment0.text=\n\ Description\ of\ class\ PremiumMember\:-\ (\n\ The\ PremiumMember\ class\ is\ a\ specialized\ subclass\ of\ GymMember\ that\ manages\ attributes\ and\ behaviors\ specific\ to\ premium\ gym\ members.\n\ It\ includes\ functionality\ for\ handling\ payments,\ assigning\ personal\ trainers,\ calculating\ discounts\ for\ full\ payment,\ tracking\ attendance,\ and\ providing\ methods\ to\ reset\ membership\ details.\n\ )\n\n\ @author\ (Lahana\ Lawaju)\n\ @author\ university_Id\ (24046776)\n
+comment1.params=id\ name\ location\ phone\ email\ gender\ DOB\ membershipStartDate\ personalTrainer
+comment1.target=PremiumMember(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment1.text=This\ is\ a\ Constructor\ for\ Premium\ class\ to\ initialize\ the\ attributes
+comment2.params=
+comment2.target=double\ getPaidAmount()
+comment3.params=
+comment3.target=double\ getDiscountAmount()
+comment4.params=
+comment4.target=java.lang.String\ getPersonalTtrainer()
+comment5.params=paidAmount
+comment5.target=java.lang.String\ payDueAmount(double)
+comment6.params=
+comment6.target=java.lang.String\ calculateDiscount()
+comment7.params=
+comment7.target=void\ revertPremiumMember()
+comment8.params=
+comment8.target=void\ markAttendance()
+comment9.params=
+comment9.target=void\ displayInfo()
+numComments=10
